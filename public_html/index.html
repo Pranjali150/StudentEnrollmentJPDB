@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Enrollment Form</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <!-- jQuery (IMPORTANT – pehle load hoga) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- JPDB -->
+    <script src="https://login2explore.com/jpdb/resources/js/0.0.4/jpdb-commons.js"></script>
+
+    <!-- Your JS -->
+    <script src="index.js"></script>
+</head>
+
+<body>
+<div class="container">
+    <h2 class="text-center">Student Enrollment Form</h2>
+
+    <form id="studentForm">
+
+        <div class="form-group">
+            <label>Roll No</label>
+            <input type="text" id="rollNo" class="form-control"
+                   onchange="getStudent()" autofocus>
+        </div>
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="fullName" class="form-control">
+        </div>
+
+        <div class="form-group">
+            <label>Class</label>
+            <input type="text" id="className" class="form-control">
+        </div>
+
+        <div class="form-group">
+            <label>Birth Date</label>
+            <input type="date" id="birthDate" class="form-control">
+        </div>
+
+        <div class="form-group">
+            <label>Address</label>
+            <input type="text" id="address" class="form-control">
+        </div>
+
+        <div class="form-group">
+            <label>Enrollment Date</label>
+            <input type="date" id="enrollDate" class="form-control">
+        </div>
+
+        <div class="text-center">
+            <button type="button" class="btn btn-success" onclick="saveStudent()">Save</button>
+            <button type="button" class="btn btn-primary" onclick="updateStudent()">Update</button>
+            <button type="reset" class="btn btn-warning">Reset</button>
+        </div>
+
+    </form>
+</div>
+</body>
+</html>
